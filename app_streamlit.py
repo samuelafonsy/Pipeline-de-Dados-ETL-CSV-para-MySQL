@@ -58,16 +58,16 @@ def main():
     with col_a:
         st.subheader("Salário médio por ano")
         st.line_chart(
-            {"labels": [r["ano"] for r in charts["por_ano"]],
-             "datasets": [{"data": [r["salario_medio"] for r in charts["por_ano"]],
-                           "border_color": "#38bdf8", "fill": True}]}
+            ([r["ano"] for r in charts["por_ano"]],
+             [r["salario_medio"] for r in charts["por_ano"]]),
+            y_axis_label="Salário médio (USD)"
         )
     with col_b:
         st.subheader("Salário médio por nível de experiência")
         st.bar_chart(
-            {"labels": [r["nivel"] for r in charts["por_experiencia"]],
-             "datasets": [{"data": [r["salario_medio"] for r in charts["por_experiencia"]],
-                           "background_color": "#a78bfa"}]}
+            ([r["nivel"] for r in charts["por_experiencia"]],
+             [r["salario_medio"] for r in charts["por_experiencia"]]),
+            y_axis_label="Salário médio (USD)"
         )
 
     col_c, col_d = st.columns(2)
@@ -78,9 +78,9 @@ def main():
     with col_d:
         st.subheader("Top famílias de papel")
         st.bar_chart(
-            {"labels": [r["familia"] for r in charts["por_familia"]],
-             "datasets": [{"data": [r["salario_medio"] for r in charts["por_familia"]],
-                           "background_color": "#34d399"}]}
+            ([r["familia"] for r in charts["por_familia"]],
+             [r["salario_medio"] for r in charts["por_familia"]]),
+            y_axis_label="Salário médio (USD)"
         )
 
     st.subheader("Top profissões (salário médio)")
