@@ -4,7 +4,7 @@ import streamlit as st
 
 st.set_page_config(page_title="IA no Trabalho — Dashboard", layout="wide")
 
-DB = dict(host="127.0.0.1", port=3307, user="root", password="", database="etl_cv")
+DB = dict(host="127.0.0.1", port=3307, user="samuel", password="samuel", database="etl_cv")
 
 QUERIES = {
     "por_ano": "SELECT ano, total_jobs, salario_medio, soma_salarios FROM v_cv_por_ano ORDER BY ano",

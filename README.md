@@ -11,7 +11,7 @@ Projeto de ETL dos CSVs de salários/IA no trabalho, carga no MySQL e dashboard 
 
 ## MySQL
 
-O script espera um MySQL em `127.0.0.1:3307`, usuário `root`, senha vazia. No ambiente atual foi iniciado um servidor próprio:
+O script espera um MySQL em `127.0.0.1:3307`, usuário `samuel`, senha `samuel` (usuário criado com `GRANT ALL PRIVILEGES`). No ambiente atual foi iniciado um servidor próprio:
 
 ```bash
 mkdir -p /tmp/opencode/mysql/data

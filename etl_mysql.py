@@ -8,8 +8,8 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 DATASET = os.path.join(BASE, "dataset")
 
 DB_NAME = "etl_cv"
-DB_USER = "root"
-DB_PASSWORD = ""
+DB_USER = "samuel"
+DB_PASSWORD = "samuel"
 DB_HOST = "127.0.0.1"
 DB_PORT = 3307
 
