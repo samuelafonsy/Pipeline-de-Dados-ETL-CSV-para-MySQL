@@ -1,0 +1,315 @@
+work_year,experience_level,employment_type,job_title,salary,salary_currency,salary_in_usd,employee_residence,remote_ratio,company_location,company_size,experience_level_label,employment_type_label,work_mode,salary_outlier_flag,role_family,isco_group_hint
+2025,EX,FT,Head of Data,348516,USD,348516,US,0,US,M,Executive-level,Full-time,On-site,True,Analytics Manager,Information and communications technology service managers
+2025,EX,FT,Head of Data,232344,USD,232344,US,0,US,M,Executive-level,Full-time,On-site,False,Analytics Manager,Information and communications technology service managers
+2025,SE,FT,Data Scientist,145400,USD,145400,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,81600,USD,81600,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,MI,FT,Engineer,160000,USD,160000,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Engineer,140000,USD,140000,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,AI Product Lead,175000,USD,175000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,AI Product Lead,152900,USD,152900,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,AI Engineer,97900,USD,97900,US,100,US,M,Senior-level,Full-time,Remote,False,AI Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,89900,USD,89900,US,100,US,M,Senior-level,Full-time,Remote,False,AI Engineer,Software and applications developers
+2025,SE,FT,Business Intelligence Engineer,180500,USD,180500,US,0,US,M,Senior-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Business Intelligence Engineer,113000,USD,113000,US,0,US,M,Senior-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Manager,230000,USD,230000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Manager,121000,USD,121000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Computer Vision Engineer,250000,USD,250000,US,0,US,M,Senior-level,Full-time,On-site,False,Computer Vision,Software and applications developers
+2025,SE,FT,Computer Vision Engineer,220000,USD,220000,US,0,US,M,Senior-level,Full-time,On-site,False,Computer Vision,Software and applications developers
+2025,MI,FT,AI Engineer,200000,USD,200000,US,0,US,M,Mid-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,MI,FT,AI Engineer,145000,USD,145000,US,0,US,M,Mid-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,MI,FT,AI Engineer,265000,USD,265000,US,100,US,M,Mid-level,Full-time,Remote,False,AI Engineer,Software and applications developers
+2025,MI,FT,AI Engineer,175000,USD,175000,US,100,US,M,Mid-level,Full-time,Remote,False,AI Engineer,Software and applications developers
+2025,EX,FT,Data Management,219800,USD,219800,US,100,US,M,Executive-level,Full-time,Remote,False,Other / Unclassified,
+2025,EX,FT,Data Management,179500,USD,179500,US,100,US,M,Executive-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Product Manager,207000,USD,207000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Product Manager,144200,USD,144200,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Data Engineer,200000,USD,200000,US,100,US,M,Senior-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,106200,USD,106200,US,100,US,M,Senior-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,195300,USD,195300,US,0,US,M,Senior-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,149000,USD,149000,US,0,US,M,Senior-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,MI,FT,Data Engineer,183300,USD,183300,US,100,US,M,Mid-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,MI,FT,Data Engineer,117000,USD,117000,US,100,US,M,Mid-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,213850,USD,213850,US,100,US,M,Senior-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,136800,USD,136800,US,100,US,M,Senior-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,146550,USD,146550,US,0,US,M,Senior-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,101200,USD,101200,US,0,US,M,Senior-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,200700,USD,200700,US,0,US,M,Senior-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,175800,USD,175800,US,0,US,M,Senior-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,EX,FT,Data Engineer,275000,USD,275000,US,0,US,M,Executive-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,EX,FT,Data Engineer,195000,USD,195000,US,0,US,M,Executive-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,155000,USD,155000,US,100,US,M,Senior-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,93000,USD,93000,US,100,US,M,Senior-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,SE,FT,Engineer,215000,USD,215000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,200000,USD,200000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Product Manager,140000,USD,140000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Product Manager,110000,USD,110000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Machine Learning Engineer,223000,USD,223000,US,0,US,M,Senior-level,Full-time,On-site,False,ML Engineer,Software and applications developers
+2025,SE,FT,Machine Learning Engineer,191000,USD,191000,US,0,US,M,Senior-level,Full-time,On-site,False,ML Engineer,Software and applications developers
+2025,SE,FT,Machine Learning Engineer,210000,USD,210000,US,100,US,M,Senior-level,Full-time,Remote,False,ML Engineer,Software and applications developers
+2025,SE,FT,Machine Learning Engineer,106200,USD,106200,US,100,US,M,Senior-level,Full-time,Remote,False,ML Engineer,Software and applications developers
+2025,SE,FT,Engineer,350000,USD,350000,US,0,US,M,Senior-level,Full-time,On-site,True,Other / Unclassified,
+2025,SE,FT,Engineer,300000,USD,300000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Machine Learning Engineer,150250,USD,150250,US,0,US,M,Mid-level,Full-time,On-site,False,ML Engineer,Software and applications developers
+2025,MI,FT,Machine Learning Engineer,120000,USD,120000,US,0,US,M,Mid-level,Full-time,On-site,False,ML Engineer,Software and applications developers
+2025,MI,FT,Machine Learning Engineer,175000,USD,175000,US,100,US,M,Mid-level,Full-time,Remote,False,ML Engineer,Software and applications developers
+2025,MI,FT,Machine Learning Engineer,130000,USD,130000,US,100,US,M,Mid-level,Full-time,Remote,False,ML Engineer,Software and applications developers
+2025,SE,FT,Machine Learning Engineer,331200,USD,331200,US,0,US,M,Senior-level,Full-time,On-site,False,ML Engineer,Software and applications developers
+2025,SE,FT,Machine Learning Engineer,163000,USD,163000,US,0,US,M,Senior-level,Full-time,On-site,False,ML Engineer,Software and applications developers
+2025,SE,FT,Machine Learning Engineer,240000,USD,240000,US,100,US,M,Senior-level,Full-time,Remote,False,ML Engineer,Software and applications developers
+2025,SE,FT,Machine Learning Engineer,200000,USD,200000,US,100,US,M,Senior-level,Full-time,Remote,False,ML Engineer,Software and applications developers
+2025,MI,FT,Machine Learning Engineer,140000,USD,140000,US,100,US,M,Mid-level,Full-time,Remote,False,ML Engineer,Software and applications developers
+2025,MI,FT,Machine Learning Engineer,117000,USD,117000,US,100,US,M,Mid-level,Full-time,Remote,False,ML Engineer,Software and applications developers
+2025,SE,FT,Software Engineer,200000,USD,200000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,170000,USD,170000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Machine Learning Engineer,153738,USD,153738,US,0,US,M,Senior-level,Full-time,On-site,False,ML Engineer,Software and applications developers
+2025,SE,FT,Machine Learning Engineer,107617,USD,107617,US,0,US,M,Senior-level,Full-time,On-site,False,ML Engineer,Software and applications developers
+2025,SE,FT,Data Scientist,235400,USD,235400,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,213146,USD,213146,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,166000,USD,166000,CA,100,CA,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,103000,USD,103000,CA,100,CA,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,217000,USD,217000,US,100,US,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,127000,USD,127000,US,100,US,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,335720,USD,335720,US,100,US,M,Senior-level,Full-time,Remote,True,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,163064,USD,163064,US,100,US,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,110000,USD,110000,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,85000,USD,85000,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,MI,FT,Data Scientist,75000,USD,75000,US,0,US,M,Mid-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,MI,FT,Data Scientist,65250,USD,65250,US,0,US,M,Mid-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,120000,USD,120000,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,100000,USD,100000,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,MI,FT,Data Scientist,142000,USD,142000,US,0,US,M,Mid-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,MI,FT,Data Scientist,99336,USD,99336,US,0,US,M,Mid-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,115350,USD,115350,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,88300,USD,88300,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,MI,FT,Data Scientist,166700,USD,166700,US,0,US,M,Mid-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,MI,FT,Data Scientist,101100,USD,101100,US,0,US,M,Mid-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,MI,FT,Data Analyst,136800,USD,136800,US,0,US,M,Mid-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,MI,FT,Data Analyst,79500,USD,79500,US,0,US,M,Mid-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Engineer,183000,USD,183000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,125000,USD,125000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Research Scientist,112003,USD,112003,US,0,US,M,Mid-level,Full-time,On-site,False,Research Scientist,Physical and earth science professionals
+2025,MI,FT,Research Scientist,81456,USD,81456,US,0,US,M,Mid-level,Full-time,On-site,False,Research Scientist,Physical and earth science professionals
+2025,SE,FT,AI Engineer,239000,USD,239000,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,196000,USD,196000,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,266000,USD,266000,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,218000,USD,218000,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,212000,USD,212000,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,174000,USD,174000,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,SE,FT,Developer,170000,USD,170000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Developer,48000,USD,48000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Data Analyst,119681,USD,119681,US,0,US,M,Senior-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Data Analyst,72534,USD,72534,US,0,US,M,Senior-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Data Analyst,218500,USD,218500,US,0,US,M,Senior-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Data Analyst,105000,USD,105000,US,0,US,M,Senior-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,MI,FT,Data Analyst,162800,USD,162800,US,0,US,M,Mid-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,MI,FT,Data Analyst,97700,USD,97700,US,0,US,M,Mid-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,MI,FT,Data Analyst,62000,USD,62000,US,0,US,M,Mid-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,MI,FT,Data Analyst,44000,USD,44000,US,0,US,M,Mid-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,MI,FT,Manager,64480,USD,64480,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Manager,50162,USD,50162,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Data Analyst,115500,USD,115500,US,0,US,M,Mid-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,MI,FT,Data Analyst,98175,USD,98175,US,0,US,M,Mid-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Data Analyst,232000,USD,232000,US,0,US,M,Senior-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Data Analyst,129000,USD,129000,US,0,US,M,Senior-level,Full-time,On-site,False,Data Analyst,Business services and administration managers
+2025,MI,FT,Associate,146100,USD,146100,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Associate,91500,USD,91500,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Computational Scientist,174200,USD,174200,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Computational Scientist,109000,USD,109000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Analyst,85000,USD,85000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Analyst,70000,USD,70000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,AI Scientist,308000,USD,308000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,AI Scientist,224000,USD,224000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,AI Scientist,269500,USD,269500,CA,0,CA,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,AI Scientist,196000,USD,196000,CA,0,CA,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,DataOps Engineer,73836,EUR,77722,NL,0,NL,M,Entry-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Prompt Engineer,145400,USD,145400,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Prompt Engineer,81600,USD,81600,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,203200,USD,203200,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,162600,USD,162600,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Manager,293000,USD,293000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Manager,213000,USD,213000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Developer,215000,USD,215000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Developer,185000,USD,185000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Data Governance Engineer,174980,USD,174980,CA,0,CA,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Data Governance Engineer,94220,USD,94220,CA,0,CA,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Analytics Engineer,126000,USD,126000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Analytics Engineer,119000,USD,119000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Analytics Engineer,300000,USD,300000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Analytics Engineer,200000,USD,200000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Analytics Engineer,150000,USD,150000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,AI Governance Specialist,142000,USD,142000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,AI Governance Specialist,86000,USD,86000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Backend Engineer,278250,USD,278250,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Backend Engineer,159000,USD,159000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,255000,USD,255000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,204000,USD,204000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,205000,USD,205000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,165000,USD,165000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,DevOps Engineer,220000,USD,220000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,DevOps Engineer,210000,USD,210000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Engineer,200200,USD,200200,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,178360,USD,178360,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Software Engineer,290180,USD,290180,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Software Engineer,286859,USD,286859,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Systems Engineer,164000,USD,164000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Systems Engineer,111000,USD,111000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Tech Lead,200000,USD,200000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Tech Lead,139000,USD,139000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Analyst,181000,USD,181000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Analyst,126000,USD,126000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Research Scientist,244000,USD,244000,US,0,US,M,Mid-level,Full-time,On-site,False,Research Scientist,Physical and earth science professionals
+2025,MI,FT,Research Scientist,166000,USD,166000,US,0,US,M,Mid-level,Full-time,On-site,False,Research Scientist,Physical and earth science professionals
+2025,SE,FT,Solutions Engineer,133750,USD,133750,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Solutions Engineer,95500,USD,95500,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,234600,USD,234600,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Engineer,170200,USD,170200,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,340000,USD,340000,US,0,US,M,Senior-level,Full-time,On-site,True,Other / Unclassified,
+2025,SE,FT,Software Engineer,286000,USD,286000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Software Engineer,215400,USD,215400,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Software Engineer,100600,USD,100600,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Systems Engineer,138000,USD,138000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Systems Engineer,106500,USD,106500,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,220500,USD,220500,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,196000,USD,196000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Systems Engineer,200000,USD,200000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Systems Engineer,150000,USD,150000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,Analyst,70824,EUR,74551,FR,0,FR,M,Entry-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Engineer,70000,GBP,88607,GB,0,GB,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Engineer,55000,GBP,69620,GB,0,GB,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Associate,132000,USD,132000,CA,0,CA,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Associate,82500,USD,82500,CA,0,CA,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,EX,FT,Analyst,185000,USD,185000,US,100,US,M,Executive-level,Full-time,Remote,False,Other / Unclassified,
+2025,EX,FT,Analyst,143000,USD,143000,US,100,US,M,Executive-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Associate,72700,USD,72700,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Associate,55700,USD,55700,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,200000,USD,200000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Engineer,175000,USD,175000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Engineer,304200,USD,304200,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,139900,USD,139900,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,EX,FT,Engineer,372000,USD,372000,US,0,US,M,Executive-level,Full-time,On-site,True,Other / Unclassified,
+2025,EX,FT,Engineer,248000,USD,248000,US,0,US,M,Executive-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Manager,170000,USD,170000,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Manager,112500,USD,112500,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Engineer,164000,USD,164000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,111000,USD,111000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Manager,229000,USD,229000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Manager,156000,USD,156000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,Engineer,90000,USD,90000,US,0,US,M,Entry-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,Engineer,54000,USD,54000,US,0,US,M,Entry-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,Engineer,94120,USD,94120,US,0,US,M,Entry-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,Engineer,90500,USD,90500,US,0,US,M,Entry-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Analyst,69000,USD,69000,CA,100,CA,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Analyst,58000,USD,58000,CA,100,CA,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Product Analyst,175000,USD,175000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Product Analyst,160000,USD,160000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Analyst,90000,USD,90000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Analyst,70000,USD,70000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,294667,USD,294667,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,235733,USD,235733,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,Researcher,215400,USD,215400,US,0,US,M,Entry-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,Researcher,100600,USD,100600,US,0,US,M,Entry-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Manager,185000,USD,185000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Manager,160000,USD,160000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Manager,258500,USD,258500,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Manager,188000,USD,188000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Analyst,106136,USD,106136,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Analyst,70087,USD,70087,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Executive,160000,USD,160000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Executive,120000,USD,120000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,169700,USD,169700,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,93300,USD,93300,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,EX,FT,Director,300000,USD,300000,US,0,US,M,Executive-level,Full-time,On-site,False,Other / Unclassified,
+2025,EX,FT,Director,203500,USD,203500,US,0,US,M,Executive-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,DevOps Engineer,200000,USD,200000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,DevOps Engineer,137510,USD,137510,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,Consultant,89000,USD,89000,US,100,US,M,Entry-level,Full-time,Remote,False,Other / Unclassified,
+2025,EN,FT,Consultant,70000,USD,70000,US,100,US,M,Entry-level,Full-time,Remote,False,Other / Unclassified,
+2025,EN,FT,Associate,122000,USD,122000,US,100,US,M,Entry-level,Full-time,Remote,False,Other / Unclassified,
+2025,EN,FT,Associate,94000,USD,94000,US,100,US,M,Entry-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,305000,USD,305000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,244000,USD,244000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Manager,240000,USD,240000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Manager,130000,USD,130000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Solutions Architect,216000,USD,216000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Solutions Architect,147000,USD,147000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Data Engineer,90900,EUR,95684,NL,0,NL,M,Mid-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,MI,FT,Data Engineer,60456,EUR,63637,NL,0,NL,M,Mid-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,222750,USD,222750,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,148500,USD,148500,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,149600,USD,149600,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,SE,FT,AI Engineer,108800,USD,108800,US,0,US,M,Senior-level,Full-time,On-site,False,AI Engineer,Software and applications developers
+2025,MI,FT,Data Reporting Specialist,90280,USD,90280,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Data Reporting Specialist,55520,USD,55520,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Business Intelligence Engineer,132700,USD,132700,US,100,US,M,Mid-level,Full-time,Remote,False,Data Analyst,Business services and administration managers
+2025,MI,FT,Business Intelligence Engineer,73800,USD,73800,US,100,US,M,Mid-level,Full-time,Remote,False,Data Analyst,Business services and administration managers
+2025,MI,FT,BI Developer,93570,USD,93570,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,BI Developer,61000,USD,61000,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,EX,FT,Director,296610,USD,296610,US,0,US,M,Executive-level,Full-time,On-site,False,Other / Unclassified,
+2025,EX,FT,Director,164780,USD,164780,US,0,US,M,Executive-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Data Manager,67000,GBP,84810,GB,0,GB,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Data Manager,54000,GBP,68354,GB,0,GB,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Machine Learning Scientist,274000,USD,274000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Machine Learning Scientist,147600,USD,147600,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Data Governance,140000,USD,140000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Data Governance,70000,USD,70000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Data Scientist,156800,USD,156800,US,100,US,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,114000,USD,114000,US,100,US,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Applied Scientist,342045,USD,342045,US,0,US,M,Senior-level,Full-time,On-site,True,Research Scientist,Physical and earth science professionals
+2025,SE,FT,Applied Scientist,201203,USD,201203,US,0,US,M,Senior-level,Full-time,On-site,False,Research Scientist,Physical and earth science professionals
+2025,EN,FT,Data Architect,95000,USD,95000,US,100,US,M,Entry-level,Full-time,Remote,False,Other / Unclassified,
+2025,EN,FT,Data Architect,85000,USD,85000,US,100,US,M,Entry-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Statistical Programmer,165600,USD,165600,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Statistical Programmer,89000,USD,89000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Data Specialist,68000,USD,68000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Data Specialist,54000,USD,54000,US,0,US,M,Mid-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,205875,USD,205875,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,137250,USD,137250,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,233500,USD,233500,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,169800,USD,169800,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Technical Architect,184700,USD,184700,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Technical Architect,138500,USD,138500,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,269640,USD,269640,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Software Engineer,163420,USD,163420,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Software Engineer,166320,USD,166320,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Software Engineer,104080,USD,104080,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Analyst,90000,USD,90000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Analyst,75000,USD,75000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Cloud Engineer,215000,USD,215000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Cloud Engineer,135000,USD,135000,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,EX,FT,Analyst,153300,USD,153300,US,0,US,M,Executive-level,Full-time,On-site,False,Other / Unclassified,
+2025,EX,FT,Analyst,134000,USD,134000,US,0,US,M,Executive-level,Full-time,On-site,False,Other / Unclassified,
+2025,EN,FT,Engineer,52000,USD,52000,US,0,US,M,Entry-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Consultant,250377,USD,250377,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Consultant,139874,USD,139874,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Business Intelligence Analyst,183800,USD,183800,US,100,US,M,Senior-level,Full-time,Remote,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Business Intelligence Analyst,110300,USD,110300,US,100,US,M,Senior-level,Full-time,Remote,False,Data Analyst,Business services and administration managers
+2025,SE,FT,Director,287300,USD,287300,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Director,160900,USD,160900,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Manager,250377,USD,250377,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Manager,139874,USD,139874,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Architect,323400,USD,323400,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Architect,216750,USD,216750,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Data Engineer,223500,USD,223500,US,0,US,M,Mid-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,MI,FT,Data Engineer,119200,USD,119200,US,0,US,M,Mid-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,228200,USD,228200,US,100,US,M,Senior-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,91300,USD,91300,US,100,US,M,Senior-level,Full-time,Remote,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,230180,USD,230180,US,0,US,M,Senior-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Engineer,164415,USD,164415,US,0,US,M,Senior-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,MI,FT,Data Engineer,231250,USD,231250,US,0,US,M,Mid-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,MI,FT,Data Engineer,111000,USD,111000,US,0,US,M,Mid-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,MI,FT,Data Engineer,140200,USD,140200,US,0,US,M,Mid-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,MI,FT,Data Engineer,104600,USD,104600,US,0,US,M,Mid-level,Full-time,On-site,False,Data Engineer,Software and applications developers
+2025,SE,FT,Data Scientist,195700,USD,195700,US,100,US,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,142300,USD,142300,US,100,US,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,186600,USD,186600,CA,100,CA,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,124400,USD,124400,CA,100,CA,M,Senior-level,Full-time,Remote,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,191869,USD,191869,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Data Scientist,125629,USD,125629,US,0,US,M,Senior-level,Full-time,On-site,False,Data Scientist,"Mathematicians, actuaries and statisticians"
+2025,SE,FT,Analyst,203000,USD,203000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Analyst,101000,USD,101000,US,0,US,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,170000,USD,170000,CA,0,CA,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,SE,FT,Engineer,130000,USD,130000,CA,0,CA,M,Senior-level,Full-time,On-site,False,Other / Unclassified,
+2025,MI,FT,Data Specialist,103576,USD,103576,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,MI,FT,Data Specialist,60927,USD,60927,US,100,US,M,Mid-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Data Architect,166810,USD,166810,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
+2025,SE,FT,Data Architect,98124,USD,98124,US,100,US,M,Senior-level,Full-time,Remote,False,Other / Unclassified,
